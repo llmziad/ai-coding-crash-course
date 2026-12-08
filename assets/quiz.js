@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-quiz]').forEach(quiz=>{quiz.querySelectorAll('button').forEach(button=>{button.addEventListener('click',()=>{const correct=button.dataset.correct==='true';quiz.querySelector('[role="status"]').textContent=(correct?'Correct. ':'Try again. ')+button.dataset.feedback;});});});
